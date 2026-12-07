@@ -1,0 +1,148 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: ivory;
+    color: black;
+    margin: 0;
+}
+
+.navbar {
+    background-color: darkgreen;
+    padding: 15px;
+}
+
+.navbar-brand {
+    color: lightgreen;
+    font-size: 22px;
+}
+
+.nav-link {
+    color: lightgreen;
+}
+
+.nav-link:hover {
+    color: limegreen;
+}
+
+
+.hero-section {
+    background-color: honeydew;
+    color: green;
+    padding: 50px 20px !important;
+}
+
+.hero-section h1 {
+    font-size: 40px;
+}
+
+.hero-section p {
+    font-size: 18px;
+}
+
+
+.btn-success {
+    background-color: #527a55;
+    border-color: #527a55;
+}
+
+.btn-success:hover {
+    background-color: green;
+    border-color: green;
+}
+
+
+section {
+    padding: 50px 0;
+}
+
+section h2 {
+    color: green;
+    margin-bottom: 20px;
+}
+
+
+#about img {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+}
+
+.card img {
+    height: 340px;
+    transition: transform 0.3s ease;
+}
+
+.card img:hover {
+    transform: scale(1.1);
+}
+
+
+#plants {
+    background-color: mintcream !important;
+}
+
+.card {
+    border: 1px solid darkgreen;
+    border-radius: 8px;
+}
+
+.card img {
+    height: 340px;
+}
+
+.card-title {
+    color: green;
+}
+
+
+#care .border {
+    background-color: white;
+    border-color: forestgreen !important;
+}
+
+#care h3 {
+    color: forestgreen;
+}
+
+
+#contact {
+    background-color: mintcream !important;
+}
+
+.alert-success {
+    background-color: lightyellow;
+    color: green;
+    border-color: darkgreen;
+}
+
+
+footer {
+    background-color: darkgreen;
+    color: white;
+    padding: 25px;
+}
+
+
+img {
+    max-width: 100%;
+}
+
+@media (max-width: 770px) {
+
+    .hero-section h1 {
+        font-size: 30px;
+    }
+
+    .hero-section {
+        padding: 50px 15px !important;
+    }
+
+    .navbar .container {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .navbar-nav {
+        justify-content: center;
+    }
+
+}
